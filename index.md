@@ -140,5 +140,13 @@ description: "Learn Cluster-lang from the ground up. A high-performance systems 
         <div class="card-num">Chapter 32</div>
         <div class="card-title">Zero-Training AI Model Weight Surgery (SafeTensors & GGUF)</div>
     </a>
+    <a class="chapter-card" href="{{ '/chapter33/' | relative_url }}">
+        <div class="card-num">Chapter 33</div>
+        <div class="card-title">Frontier AI Architecture, GPU Acceleration & Standalone Model Serving</div>
+    </a>
+    <a class="chapter-card" href="{{ '/chapter37/' | relative_url }}">
+        <div class="card-num">Chapter 37</div>
+        <div class="card-title">Cluster Sandbox Micro-OS, Safe Bounds & Production Stdlib</div>
+    </a>
 </div>
 
